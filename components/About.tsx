@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 export default function About() {
   return (
     <section
@@ -40,36 +42,18 @@ export default function About() {
               aspectRatio: "4/5",
               background: "var(--bg3)",
               border: "1px solid rgba(200,169,110,0.15)",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              flexDirection: "column",
-              gap: "1rem",
               position: "relative",
               overflow: "hidden",
             }}
           >
-            {/* Initials */}
-            <span
-              style={{
-                fontSize: "5rem",
-                color: "rgba(200,169,110,0.15)",
-                fontFamily: "Georgia, serif",
-                fontWeight: 700,
-              }}
-            >
-              M
-            </span>
-            <p
-              style={{
-                fontSize: "0.7rem",
-                letterSpacing: "0.2em",
-                color: "var(--muted)",
-                textTransform: "uppercase",
-              }}
-            >
-              Your photo here
-            </p>
+            {/* O'z rasmingizni yuklash qatori */}
+            <Image 
+              src="/madina.jpg" // public/ papkasidagi rasmingiz nomi va formati (masalan: /madina.png)
+              alt="Madina"
+              fill
+              style={{ objectFit: "cover" }}
+              priority
+            />
 
             {/* Corner accents */}
             {[
@@ -88,12 +72,13 @@ export default function About() {
                   borderStyle: "solid",
                   borderWidth: pos.top !== undefined ? "1px 0 0 1px" : "0 1px 1px 0",
                   ...pos,
+                  zIndex: 2, // Chiziqlar rasm ustida chiroyli ko'rinishi uchun
                 }}
               />
             ))}
           </div>
 
-          {/* Stats */}
+          {/* Ish tajribasi (Stats) */}
           <div
             style={{
               position: "absolute",
@@ -124,7 +109,7 @@ export default function About() {
                 marginTop: "0.3rem",
               }}
             >
-              Years of experience
+              Yillik tajriba
             </p>
           </div>
         </div>
@@ -140,7 +125,7 @@ export default function About() {
               marginBottom: "1.2rem",
             }}
           >
-            About Me
+            Men haqimda
           </p>
 
           <h2
@@ -153,11 +138,11 @@ export default function About() {
               marginBottom: "2rem",
             }}
           >
-            Passionate about creating
+            Qryativ va samarali
             <span style={{ color: "var(--accent)", fontStyle: "italic" }}>
-              {" "}meaningful{" "}
+              {" "}raqamli loyihalar{" "}
             </span>
-            digital experiences
+            yaratishga intilaman
           </h2>
 
           <p
@@ -168,9 +153,7 @@ export default function About() {
               fontSize: "0.95rem",
             }}
           >
-            I&apos;m a frontend developer and UI designer with a passion for
-            building clean, performant, and visually stunning web applications.
-            I believe that great design and great code go hand in hand.
+            Men frontend dasturchi va UI dizayneriman. Toza, tez ishlaydigan va vizual jihatdan mukammal veb-ilovalarni yarataman. Mening fikrimcha, ajoyib dizayn va sifatli kod har doim birga bo'lishi kerak.
           </p>
 
           <p
@@ -181,12 +164,10 @@ export default function About() {
               fontSize: "0.95rem",
             }}
           >
-            When I&apos;m not coding, you&apos;ll find me exploring design trends,
-            reading about emerging technologies, or working on personal creative
-            projects.
+            Bo'sh vaqtlarimda dizayn trendlarini kuzataman, yangi texnologiyalarni o'rganaman va shaxsiy kreativ loyihalarim ustida ishlayman.
           </p>
 
-          {/* Info grid */}
+          {/* Ma'lumotlar jadvali (Info grid) */}
           <div
             style={{
               display: "grid",
@@ -196,10 +177,10 @@ export default function About() {
             }}
           >
             {[
-              { label: "Name", value: "Madina" },
-              { label: "Location", value: "Tashkent, UZ" },
-              { label: "Available", value: "Freelance" },
-              { label: "Languages", value: "UZ / RU / EN" },
+              { label: "Ism", value: "Madina" },
+              { label: "Manzil", value: "Toshkent, O'zb" },
+              { label: "Status", value: "Freelance / Bandlikka ochiq" },
+              { label: "Tillar", value: "UZ / RU / EN" },
             ].map((item) => (
               <div key={item.label}>
                 <p
@@ -220,6 +201,7 @@ export default function About() {
             ))}
           </div>
 
+          {/* CV yuklab olish tugmasi */}
           <a
             href="/resume.pdf"
             download
@@ -247,7 +229,7 @@ export default function About() {
               el.style.color = "var(--accent)";
             }}
           >
-            ↓ Download CV
+            ↓ CV YUKLAB OLISH
           </a>
         </div>
       </div>

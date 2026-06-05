@@ -4,74 +4,146 @@ import { useState } from "react";
 const projects = [
   {
     id: 1,
-    title: "E-Commerce Platform",
-    category: "Web App",
+    title: "Onlayn Ma'ruzalar va Kurslar Platformasi",
+    category: "Veb Ilova",
     year: "2024",
-    desc: "A full-featured e-commerce solution with modern UI, cart functionality, and seamless checkout experience.",
-    tech: ["Next.js", "TypeScript", "Tailwind", "Stripe"],
+    desc: "Foydalanuvchilar uchun turli sohalarda interaktiv onlayn darslar, ma'ruzalar va o'quv kurslarini taqdim etuvchi zamonaviy ta'lim platformasi.",
+    tech: ["React", "TypeScript", "Tailwind CSS", "Netlify"],
     color: "#c8a96e",
-    link: "#",
+    link: "https://loquacious-souffle-fb6afe.netlify.app/",
   },
   {
     id: 2,
-    title: "Design System",
+    title: "Kreativ UI Komponentlar To'plami",
     category: "UI/UX",
     year: "2024",
-    desc: "A comprehensive design system with reusable components, tokens, and documentation for a SaaS product.",
-    tech: ["Figma", "React", "Storybook"],
+    desc: "Veb-saytlar va interfeyslar uchun maxsus tayyorlangan, foydalanuvchi tajribasini yaxshilovchi chiroyli va interaktiv komponentlar dizayni.",
+    tech: ["HTML", "CSS3", "JavaScript", "Netlify"],
     color: "#8eb8c8",
-    link: "#",
+    link: "https://prismatic-gelato-ae94b3.netlify.app/",
   },
   {
     id: 3,
-    title: "Portfolio Website",
-    category: "Web Design",
-    year: "2023",
-    desc: "A creative portfolio for a photographer featuring smooth animations and an immersive gallery experience.",
-    tech: ["Next.js", "Framer Motion", "CSS3"],
+    title: "Biznes Landing Sahifasi",
+    category: "Veb Dizayn",
+    year: "2024",
+    desc: "Zamonaviy startaplar va xizmat ko'rsatish turlari uchun yuqori konversiyali, animatsiyalarga boy va moslashuvchan korporativ veb-sahifa.",
+    tech: ["React", "Tailwind CSS", "Framer Motion", "Netlify"],
     color: "#c88e8e",
-    link: "#",
+    link: "https://iridescent-paprenjak-834be2.netlify.app/",
   },
   {
     id: 4,
-    title: "Dashboard UI",
-    category: "Web App",
+    title: "Restoran va Kafe Sayti",
+    category: "Veb Dizayn",
     year: "2023",
-    desc: "Analytics dashboard with real-time charts, data tables, and customizable widgets for business insights.",
-    tech: ["React", "TypeScript", "Recharts"],
+    desc: "Mijozlar uchun taomlar menyusi, interaktiv buyurtma berish tizimi va restoran muhitini ko'rsatuvchi vizual mukammal veb-sayt.",
+    tech: ["HTML", "Tailwind CSS", "JavaScript", "Netlify"],
     color: "#8ec88e",
-    link: "#",
+    link: "https://sweet-ganache-905420.netlify.app/",
   },
   {
     id: 5,
-    title: "Mobile App UI",
-    category: "UI/UX",
-    year: "2023",
-    desc: "Complete mobile app design with user flows, prototypes, and design handoff documentation.",
-    tech: ["Figma", "Prototyping"],
+    title: "Kreativ Portfolio va Galereya",
+    category: "Veb Dizayn",
+    year: "2024",
+    desc: "Fotograflar, dizaynerlar yoki mualliflar uchun o'z ijodiy ishlarini chiroyli ramkalar va silliq o'tish effektlari bilan taqdim etuvchi sahifa.",
+    tech: ["Next.js", "CSS Modules", "Netlify"],
     color: "#a88ec8",
-    link: "#",
+    link: "https://grand-parfait-cb071d.netlify.app/",
   },
   {
     id: 6,
-    title: "Landing Page",
-    category: "Web Design",
-    year: "2022",
-    desc: "High-conversion landing page for a SaaS startup with animated sections and optimized performance.",
-    tech: ["HTML", "CSS", "JavaScript"],
+    title: "Interaktiv Boshqaruv Paneli (Dashboard)",
+    category: "Veb Ilova",
+    year: "2023",
+    desc: "Analitika, real vaqtdagi grafiklar, ma'lumotlar jadvallari va widgetlar orqali biznes nada'jalarini kuzatish imkonini beruvchi boshqaruv tizimi.",
+    tech: ["React", "Recharts", "TypeScript", "Netlify"],
     color: "#c8b88e",
-    link: "#",
+    link: "https://thriving-malasada-450df4.netlify.app/",
+  },
+  {
+    id: 7,
+    title: "Mahsulotlar va Xizmatlar Katalogi",
+    category: "Veb Ilova",
+    year: "2024",
+    desc: "Keng qamrovli qidiruv tizimi, qulay filtrlar va mahsulotlarning batafsil tavsiflariga ega bo'lgan interaktiv katalog platformasi.",
+    tech: ["React", "Context API", "Tailwind", "Netlify"],
+    color: "#c8a96e",
+    link: "https://sprightly-daffodil-8fab94.netlify.app/",
+  },
+  {
+    id: 8,
+    title: "Zamonaviy IT-Kompaniya Sayti",
+    category: "Veb Dizayn",
+    year: "2023",
+    desc: "Dasturlash va raqamli xizmatlar ko'rsatuvchi jamoalar uchun xizmatlar ro'yxati, jamoa a'zolari va aloqa formalarini o'z ichiga olgan veb-resurs.",
+    tech: ["React", "Vanilla CSS", "Netlify"],
+    color: "#8eb8c8",
+    link: "https://astounding-alfajores-be238e.netlify.app/",
+  },
+  {
+    id: 9,
+    title: "Brend Taqdimot Sahifasi",
+    category: "UI/UX",
+    year: "2024",
+    desc: "Yangi brend yoki mahsulot uchun minimalistik va estetika jihatdan mukammal ishlangan, foydalanuvchini jalb qiluvchi taqdimot interfeysi.",
+    tech: ["HTML", "Advanced CSS", "JavaScript", "Netlify"],
+    color: "#c88e8e",
+    link: "https://jazzy-otter-dcb2f8.netlify.app/",
+  },
+  {
+    id: 10,
+    title: "Interaktiv Elektron Lug'at",
+    category: "Veb Ilova",
+    year: "2024",
+    desc: "So'zlarni tezkor qidirish, transkripsiya, ma'nolar va talaffuzni tekshirish imkonini beruvchi qulay va zamonaviy lug'at ilovasi.",
+    tech: ["React", "REST API", "Tailwind CSS", "Vercel"],
+    color: "#8ec88e",
+    link: "https://lugat-nu-six.vercel.app/",
+  },
+  {
+    id: 11,
+    title: "Real Vaqtdagi Ob-Havo Jadvali",
+    category: "Veb Ilova",
+    year: "2024",
+    desc: "Dunyo shaharlaridagi ob-havo ma'lumotlarini aniq vaqt rejimida ko'rsatuvchi, vizual grafiklar va haftalik prognozlarga ega veb-ilova.",
+    tech: ["React", "Weather API", "CSS3", "Vercel"],
+    color: "#a88ec8",
+    link: "https://real-ob-h-jadvali.vercel.app/",
+  },
+  {
+    id: 12,
+    title: "Aqlli Vazifalar Boshqaruvi (To-Do)",
+    category: "Veb Ilova",
+    year: "2024",
+    desc: "Kunlik reja va vazifalarni tartiblash, statuslarni o'zgartirish hamda ma'lumotlarni saqlab qolish xususiyatiga ega samarali To-Do ilovasi.",
+    tech: ["React", "LocalStorage", "Tailwind CSS", "Vercel"],
+    color: "#c8b88e",
+    link: "https://to-do-one-gray.vercel.app/",
+  },
+  {
+    id: 13,
+    title: "Postlar va Blog Ilovasi (Post App)",
+    category: "Veb Ilova",
+    year: "2024",
+    desc: "Foydalanuvchilar yangi postlar yaratishi, tahrirlashi va fikr qoldirishi mumkin bo'lgan dinamik va tezkor blog interfeysi.",
+    tech: ["React", "State Management", "Bootstrap", "Vercel"],
+    color: "#c8a96e",
+    link: "https://post-app-liard-one.vercel.app/",
   },
 ];
 
-const filters = ["All", "Web App", "UI/UX", "Web Design"];
+const filters = ["Barchasi", "Veb Ilova", "UI/UX", "Veb Dizayn"];
 
 export default function Projects() {
-  const [active, setActive] = useState("All");
+  const [active, setActive] = useState("Barchasi");
   const [hovered, setHovered] = useState<number | null>(null);
 
   const filtered =
-    active === "All" ? projects : projects.filter((p) => p.category === active);
+    active === "Barchasi" 
+      ? projects 
+      : projects.filter((p) => p.category === active);
 
   return (
     <section
@@ -103,7 +175,7 @@ export default function Projects() {
               marginBottom: "1rem",
             }}
           >
-            My Work
+            Mening Ishlarim
           </p>
           <h2
             style={{
@@ -113,7 +185,7 @@ export default function Projects() {
               color: "var(--text)",
             }}
           >
-            Selected Projects
+            Saralangan Loyihalar
           </h2>
         </div>
 
@@ -155,6 +227,8 @@ export default function Projects() {
           <a
             key={project.id}
             href={project.link}
+            target="_blank"
+            rel="noopener noreferrer"
             onMouseEnter={() => setHovered(project.id)}
             onMouseLeave={() => setHovered(null)}
             style={{
